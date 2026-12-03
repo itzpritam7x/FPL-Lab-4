@@ -1,0 +1,46 @@
+Sample 1 (Repeated Products & Tied Product Revenue - Generates category_report.csv and category_sales.png)
+Input:
+5
+Mouse Electronics 4 500
+Notebook Stationery 10 100
+Keyboard Electronics 2 1000
+Pen Stationery 20 50
+Mouse Electronics 2 500
+
+Output:
+Total Revenue: 7000.00
+Top Product: Mouse
+Category Revenue:
+Electronics: 5000.00
+Stationery: 2000.00
+
+----------------------------------------
+Sample 2 (Exact Product Revenue Tie - Alphabetical Winner)
+Input:
+4
+ZebraToy Toys 3 400
+AlphaToy Toys 6 200
+Desk Furniture 1 1200
+Lamp Furniture 2 300
+
+Output:
+Total Revenue: 3000.00
+Top Product: AlphaToy
+Category Revenue:
+Furniture: 1800.00
+Toys: 1200.00
+
+----------------------------------------
+Sample 3 (Zero Unit Price Edge Case)
+Input:
+3
+PromoItem Accessories 10 0
+Charger Electronics 3 750.50
+Cable Accessories 2 150.25
+
+Output:
+Total Revenue: 2552.00
+Top Product: Charger
+Category Revenue:
+Accessories: 300.50
+Electronics: 2251.50

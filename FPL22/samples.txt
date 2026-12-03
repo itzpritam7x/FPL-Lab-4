@@ -1,0 +1,36 @@
+Sample 1 (Quarterly Sales - Produced submitted sales_line.png and sales_bar.png)
+Input:
+4
+Q1 12500.50
+Q2 18400.00
+Q3 15200.75
+Q4 21900.25
+
+Output:
+Total Sales: 68001.50
+Highest Sales Label: Q4
+
+----------------------------------------
+Sample 2 (Tied Highest Sales - First Record Selected)
+Input:
+4
+Jan 5000
+Feb 8500
+Mar 8500
+Apr 6000
+
+Output:
+Total Sales: 28000.00
+Highest Sales Label: Feb
+
+----------------------------------------
+Sample 3 (Zero Sales Included)
+Input:
+3
+North 0
+South 4250.5
+West 3100
+
+Output:
+Total Sales: 7350.50
+Highest Sales Label: South

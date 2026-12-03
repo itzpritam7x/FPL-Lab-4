@@ -1,0 +1,40 @@
+Sample 1 (Topper Tie + Attendance Failure - Generates student_report.csv)
+Input:
+4
+Asha 80 90 70 85
+Rohan 85 75 80 90
+Meera 80 75 75 70
+Kabir 35 80 75 88
+
+Output:
+Class Average: 75.00
+Topper: Asha
+Passed Count: 2
+Failed Students: Meera Kabir
+
+----------------------------------------
+Sample 2 (All Students Pass)
+Input:
+3
+Ananya 60 70 80 80
+Vikram 40 40 40 75
+Neha 95 92 98 96
+
+Output:
+Class Average: 68.33
+Topper: Neha
+Passed Count: 3
+Failed Students: None
+
+----------------------------------------
+Sample 3 (All Students Fail)
+Input:
+2
+Dev 39 90 90 90
+Tara 80 80 80 74
+
+Output:
+Class Average: 76.50
+Topper: Tara
+Passed Count: 0
+Failed Students: Dev Tara

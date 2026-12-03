@@ -1,0 +1,47 @@
+Sample 1 (Multiple Categories with Missing Values - Generates cleaned_data.csv)
+Input:
+6
+Electronics 100
+Books 40
+Electronics NA
+Books 60
+Clothing 50
+Electronics 200
+
+Output:
+Missing Values Filled: 1
+Category Averages:
+Books: 50.00
+Clothing: 50.00
+Electronics: 150.00
+
+----------------------------------------
+Sample 2 (No Missing Values)
+Input:
+4
+Food 120
+Travel 300
+Food 180
+Travel 500
+
+Output:
+Missing Values Filled: 0
+Category Averages:
+Food: 150.00
+Travel: 400.00
+
+----------------------------------------
+Sample 3 (Multiple Missing Values in the Same Category)
+Input:
+5
+Lab NA
+Lab 80
+Lab NA
+Lecture 90
+Lecture NA
+
+Output:
+Missing Values Filled: 3
+Category Averages:
+Lab: 80.00
+Lecture: 90.00
